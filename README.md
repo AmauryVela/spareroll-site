@@ -32,7 +32,7 @@ spareroll.com is unregistered as of 2026-12-10. If you register it: Settings →
 
 ## Verify before going live
 
-- The policy says Full Disk Access is used by the first release only. If the App Store build goes PhotoKit-only (B7), edit that bullet in both languages.
+- The policy scopes Full Disk Access to the download version only; the Mac App Store build is PhotoKit-only and doesn't use it.
 - If the Developer ID build ships with Sparkle updates, the app contacts the update feed; add one sentence to the policy.
 - The data folder in "Delete everything" is today's `~/Library/Application Support/PhotosTracker`; it changes with the bundle ID migration (R1).
 - "Open source later" is stated on the landing page; remove if that plan changes.
